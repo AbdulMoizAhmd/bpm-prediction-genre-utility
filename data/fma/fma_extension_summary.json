@@ -1,0 +1,17 @@
+{
+  "source": "FMA official metadata/features archive",
+  "audio_feature_rows": 106574,
+  "audio_feature_count_mean_std": 148,
+  "tempo_rows_used": 13097,
+  "genre_tempo_rows_before_class_filter": 9325,
+  "genre_rows_used": 9308,
+  "genre_classes_used": 11,
+  "tempo_target_note": "FMA echonest.csv tempo is an Echo Nest audio feature and is used here as a proxy tempo label.",
+  "best_tempo_model": "LightGBM + ExtraTrees",
+  "best_tempo_rmse": 33.75918807927678,
+  "baseline_tempo_rmse": 34.76396785412515,
+  "logreg_accuracy_delta_with_bpm": -0.00042973785990552127,
+  "logreg_macro_f1_delta_with_bpm": -0.0012275018255299974,
+  "lgbm_accuracy_delta_with_bpm": 0.001504082509669158,
+  "lgbm_macro_f1_delta_with_bpm": 0.008444335869320696
+}

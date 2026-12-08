@@ -1,0 +1,30 @@
+{
+  "train_shape": [
+    524164,
+    11
+  ],
+  "test_shape": [
+    174722,
+    10
+  ],
+  "n_features": 9,
+  "missing_train": 0,
+  "target_mean": 119.03489938795873,
+  "target_std": 26.468077212186287,
+  "target_min": 46.718,
+  "target_max": 206.037,
+  "final_oof_rmse": 26.459040960835782,
+  "final_oof_mae": 21.191791488714138,
+  "final_oof_r2": 0.0006807807059876492,
+  "baseline_oof_rmse": 26.46807841758784,
+  "absolute_rmse_gain_vs_baseline": 0.009037456752057693,
+  "relative_rmse_gain_pct": 0.03414474073060163,
+  "oof_prediction_mean": 119.03905237421641,
+  "oof_prediction_std": 0.5917350821482027,
+  "full_training_seconds": 3.7854719161987305,
+  "hist_n_iter": 239,
+  "test_prediction_mean": 119.03439312292642,
+  "test_prediction_std": 0.621320512365698,
+  "test_prediction_min": 113.36069052640781,
+  "test_prediction_max": 128.4974210939776
+}

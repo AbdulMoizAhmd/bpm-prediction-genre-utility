@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+lightgbm>=4.0
+xgboost>=2.0
+catboost>=1.2
+librosa>=0.10
+soundfile>=0.12
+jupyter>=1.0
+nbformat>=5.9
